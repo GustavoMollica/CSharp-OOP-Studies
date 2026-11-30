@@ -50,6 +50,12 @@ Esta seção não teve exercícios práticos. Ela abordou recursos da linguagem 
 | [BlogPosts](./Section08-Enumerations-Composition/BlogPosts) | Composição com lista de objetos, `StringBuilder`, valor gerado uma única vez em inicializador de auto-property, formatação de data fixa |
 | [OrderManagement](./Section08-Enumerations-Composition/OrderManagement) | Enum aceito apenas pelo nome, composição em vários níveis (pedido, itens, produto, cliente), preço do item guardado no momento da compra, totais delegados aos itens, resumo com `StringBuilder` |
 
+### [Section09 - Herança, Polimorfismo](./Section09-Inheritance-Polymorphism)
+
+| Exercício | Principais conceitos |
+|---|---|
+| [EmployeePayrollPolymorphism](./Section09-Inheritance-Polymorphism/EmployeePayrollPolymorphism) | Herança, polimorfismo com `virtual`/`override`, reaproveitamento com `base`, `sealed override`, upcasting em lista do tipo base, entidades imutáveis com encadeamento de construtores |
+
 ## Tecnologias
 
 - C# / .NET 10

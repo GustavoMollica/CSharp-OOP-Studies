@@ -50,6 +50,12 @@ This section had no practical exercises. It covered language features and types 
 | [BlogPosts](./Section08-Enumerations-Composition/BlogPosts) | Composition with a list of objects, `StringBuilder`, value generated once in an auto-property initializer, fixed date formatting |
 | [OrderManagement](./Section08-Enumerations-Composition/OrderManagement) | Enums parsed by name only, multi-level composition (order, items, product, client), price snapshot per item, totals delegated to items, `StringBuilder` summary |
 
+### [Section09 - Inheritance, Polymorphism](./Section09-Inheritance-Polymorphism)
+
+| Exercise | Main concepts |
+|---|---|
+| [EmployeePayrollPolymorphism](./Section09-Inheritance-Polymorphism/EmployeePayrollPolymorphism) | Inheritance, polymorphism with `virtual`/`override`, `base` method reuse, `sealed override`, upcasting into a base-type list, immutable entities with constructor chaining |
+
 ## Technologies
 
 - C# / .NET 10
