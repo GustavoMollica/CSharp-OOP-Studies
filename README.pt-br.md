@@ -55,6 +55,7 @@ Esta seção não teve exercícios práticos. Ela abordou recursos da linguagem 
 | Exercício | Principais conceitos |
 |---|---|
 | [EmployeePayrollPolymorphism](./Section09-Inheritance-Polymorphism/EmployeePayrollPolymorphism) | Herança, polimorfismo com `virtual`/`override`, reaproveitamento com `base`, `sealed override`, upcasting em lista do tipo base, entidades imutáveis com encadeamento de construtores |
+| [ProductPriceTagPolymorphism](./Section09-Inheritance-Polymorphism/ProductPriceTagPolymorphism) | Herança com duas classes derivadas, polimorfismo com `virtual`/`sealed override`, cálculo de preço específico da derivada, upcasting em lista do tipo base, conversão de data com formato fixo |
 
 ## Tecnologias
 

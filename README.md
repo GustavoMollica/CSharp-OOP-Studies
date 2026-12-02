@@ -55,6 +55,7 @@ This section had no practical exercises. It covered language features and types 
 | Exercise | Main concepts |
 |---|---|
 | [EmployeePayrollPolymorphism](./Section09-Inheritance-Polymorphism/EmployeePayrollPolymorphism) | Inheritance, polymorphism with `virtual`/`override`, `base` method reuse, `sealed override`, upcasting into a base-type list, immutable entities with constructor chaining |
+| [ProductPriceTagPolymorphism](./Section09-Inheritance-Polymorphism/ProductPriceTagPolymorphism) | Inheritance with two derived classes, polymorphism with `virtual`/`sealed override`, derived-specific price calculation, upcasting into a base-type list, date parsing with a fixed format |
 
 ## Technologies
 
