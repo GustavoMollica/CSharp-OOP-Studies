@@ -57,6 +57,7 @@ Esta seção não teve exercícios práticos. Ela abordou recursos da linguagem 
 | [EmployeePayrollPolymorphism](./Section09-Inheritance-Polymorphism/EmployeePayrollPolymorphism) | Herança, polimorfismo com `virtual`/`override`, reaproveitamento com `base`, `sealed override`, upcasting em lista do tipo base, entidades imutáveis com encadeamento de construtores |
 | [ProductPriceTagPolymorphism](./Section09-Inheritance-Polymorphism/ProductPriceTagPolymorphism) | Herança com duas classes derivadas, polimorfismo com `virtual`/`sealed override`, cálculo de preço específico da derivada, upcasting em lista do tipo base, conversão de data com formato fixo |
 | [ShapeAreaAbstraction](./Section09-Inheritance-Polymorphism/ShapeAreaAbstraction) | Classe abstrata com construtor protected, método abstrato implementado por cada classe derivada, `sealed override`, upcasting em lista do tipo base, conversão de enum sem diferenciar maiúsculas de minúsculas |
+| [TaxPayerAbstraction](./Section09-Inheritance-Polymorphism/TaxPayerAbstraction) | Classe abstrata com regras de imposto específicas de cada derivada, método abstrato, `sealed override`, propriedades calculadas privadas para alíquotas, constantes de domínio, total acumulado sobre lista do tipo base |
 
 ## Tecnologias
 

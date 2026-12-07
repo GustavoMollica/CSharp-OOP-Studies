@@ -57,6 +57,7 @@ This section had no practical exercises. It covered language features and types 
 | [EmployeePayrollPolymorphism](./Section09-Inheritance-Polymorphism/EmployeePayrollPolymorphism) | Inheritance, polymorphism with `virtual`/`override`, `base` method reuse, `sealed override`, upcasting into a base-type list, immutable entities with constructor chaining |
 | [ProductPriceTagPolymorphism](./Section09-Inheritance-Polymorphism/ProductPriceTagPolymorphism) | Inheritance with two derived classes, polymorphism with `virtual`/`sealed override`, derived-specific price calculation, upcasting into a base-type list, date parsing with a fixed format |
 | [ShapeAreaAbstraction](./Section09-Inheritance-Polymorphism/ShapeAreaAbstraction) | Abstract class with a protected constructor, abstract method implemented by each derived class, `sealed override`, upcasting into a base-type list, case-insensitive enum parsing |
+| [TaxPayerAbstraction](./Section09-Inheritance-Polymorphism/TaxPayerAbstraction) | Abstract class with derived-specific tax rules, abstract method, `sealed override`, private computed properties for tax rates, domain constants, aggregate total over a base-type list |
 
 ## Technologies
 
