@@ -4,6 +4,8 @@
 
 Aplicação console simples em C# para praticar tratamento de exceções: uma entidade de reserva de hotel que protege as próprias regras de negócio lançando uma exceção personalizada, e um menu de console que a captura e permite ao usuário tentar novamente.
 
+**Origem:** exercício do curso — *C# COMPLETO Programação Orientada a Objetos + Projetos* (Nélio Alves), Seção 10
+
 ## Visão Geral
 
 Este exercício modela uma reserva de hotel com número do quarto, data de entrada e data de saída. Por meio de um menu no console, o usuário pode criar, alterar e cancelar reservas, e cada reserva é exibida com a sua duração em dias. Reservas inválidas são recusadas de acordo com as regras de negócio, com uma mensagem clara explicando o motivo.
