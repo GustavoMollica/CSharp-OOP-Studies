@@ -4,6 +4,8 @@
 
 A simple console application built in C# to practice exception handling: a hotel reservation entity that protects its own business rules by throwing a custom exception, and a console menu that catches it and lets the user try again.
 
+**Source:** course exercise — *C# COMPLETO Programação Orientada a Objetos + Projetos* (Nélio Alves), Section 10
+
 ## Overview
 
 This exercise models a hotel reservation with a room number, a check-in date and a check-out date. Through a console menu, the user can create, update and cancel reservations, and every reservation is shown with its duration in days. Invalid reservations are rejected according to the business rules, with a clear message explaining why.
