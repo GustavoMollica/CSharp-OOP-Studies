@@ -59,6 +59,12 @@ This section had no practical exercises. It covered language features and types 
 | [ShapeAreaAbstraction](./Section09-Inheritance-Polymorphism/ShapeAreaAbstraction) | Abstract class with a protected constructor, abstract method implemented by each derived class, `sealed override`, upcasting into a base-type list, case-insensitive enum parsing |
 | [TaxPayerAbstraction](./Section09-Inheritance-Polymorphism/TaxPayerAbstraction) | Abstract class with derived-specific tax rules, abstract method, `sealed override`, private computed properties for tax rates, domain constants, aggregate total over a base-type list |
 
+### [Section10 - Exception Handling](./Section10-Exception-Handling)
+
+| Exercise | Main concepts |
+|---|---|
+| [HotelReservation](./Section10-Exception-Handling/HotelReservation) | Custom exception inheriting from `Exception`, business rules enforced inside the entity, `try/catch` inside the menu loop with a generic safety net, `DateOnly` with duration via `DayNumber`, console menu with an explicit exit option |
+
 ## Technologies
 
 - C# / .NET 10

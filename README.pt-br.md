@@ -59,6 +59,12 @@ Esta seção não teve exercícios práticos. Ela abordou recursos da linguagem 
 | [ShapeAreaAbstraction](./Section09-Inheritance-Polymorphism/ShapeAreaAbstraction) | Classe abstrata com construtor protected, método abstrato implementado por cada classe derivada, `sealed override`, upcasting em lista do tipo base, conversão de enum sem diferenciar maiúsculas de minúsculas |
 | [TaxPayerAbstraction](./Section09-Inheritance-Polymorphism/TaxPayerAbstraction) | Classe abstrata com regras de imposto específicas de cada derivada, método abstrato, `sealed override`, propriedades calculadas privadas para alíquotas, constantes de domínio, total acumulado sobre lista do tipo base |
 
+### [Section10 - Tratamento de Exceções](./Section10-Exception-Handling)
+
+| Exercício | Principais conceitos |
+|---|---|
+| [HotelReservation](./Section10-Exception-Handling/HotelReservation) | Exceção personalizada herdando de `Exception`, regras de negócio garantidas dentro da entidade, `try/catch` dentro do laço do menu com rede de segurança genérica, `DateOnly` com duração via `DayNumber`, menu de console com opção explícita de saída |
+
 ## Tecnologias
 
 - C# / .NET 10
