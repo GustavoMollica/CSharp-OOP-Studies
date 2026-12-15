@@ -4,19 +4,19 @@ namespace BankAccountWithdrawal.Entities;
 
 public class Account
 {
-    public int Number {  get; }
+    public int Number { get; }
     public string Holder { get; }
     public decimal Balance { get; private set; }
-    public decimal WithdrawLimit { get; }
+    public decimal WithdrawalLimit { get; }
 
-    public Account(int number, string holder, decimal balance, decimal withdrawLimit)
+    public Account(int number, string holder, decimal balance, decimal withdrawalLimit)
     {
-        ValidateValues(number, holder, balance, withdrawLimit);
+        ValidateAccountData(number, holder, balance, withdrawalLimit);
 
         Number = number;
         Holder = holder;
         Balance = balance;
-        WithdrawLimit = withdrawLimit;
+        WithdrawalLimit = withdrawalLimit;
     }
 
     public void Deposit(decimal amount)
@@ -29,23 +29,25 @@ public class Account
 
     public void Withdraw(decimal amount)
     {
-        if (amount > WithdrawLimit)
-            throw new DomainException($"Valor para saque não pode ser maior do que o limite de {WithdrawLimit} reais permitido");
+        if (amount <= 0)
+            throw new DomainException("Valor do saque deve ser maior que zero");
+        else if (amount > WithdrawalLimit)
+            throw new DomainException($"Valor do saque nao pode ser maior que o limite de saque de {WithdrawalLimit:F2}");
         else if (amount > Balance)
-            throw new DomainException($"O saque nao pode ser maior que o saldo de {Balance} reais da conta");
+            throw new DomainException($"Valor do saque nao pode ser maior que o saldo de {Balance:F2}");
 
         Balance -= amount;
     }
 
-    private void ValidateValues(int number, string holder, decimal balance, decimal withdrawLimit)
+    private void ValidateAccountData(int number, string holder, decimal balance, decimal withdrawalLimit)
     {
         if (number <= 0)
             throw new DomainException("Numero da conta deve ser maior que zero");
         else if (string.IsNullOrWhiteSpace(holder))
-            throw new NullReferenceException($"Nome do titular nao foi preenchido, preencha corretamente");
+            throw new DomainException("Nome do titular nao foi preenchido, preencha corretamente");
         else if (balance < 0)
-            throw new DomainException("Valor da conta nao pode ser negativo");
-        else if (withdrawLimit < 0)
+            throw new DomainException("Saldo inicial nao pode ser negativo");
+        else if (withdrawalLimit < 0)
             throw new DomainException("Limite de saque nao pode ser negativo");
     }
 }
