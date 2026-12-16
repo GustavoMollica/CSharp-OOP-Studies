@@ -64,6 +64,7 @@ Esta seção não teve exercícios práticos. Ela abordou recursos da linguagem 
 | Exercício | Principais conceitos |
 |---|---|
 | [HotelReservation](./Section10-Exception-Handling/HotelReservation) | Exceção personalizada herdando de `Exception`, regras de negócio garantidas dentro da entidade, `try/catch` dentro do laço do menu com rede de segurança genérica, `DateOnly` com duração via `DayNumber`, menu de console com opção explícita de saída |
+| [BankAccountWithdrawal](./Section10-Exception-Handling/BankAccountWithdrawal) | Exceção personalizada lançada pela entidade com dados de conta inválidos e com saques acima do limite ou do saldo, mensagens de erro com os valores envolvidos, `try/catch` com rede de segurança genérica, valores monetários com `decimal` |
 
 ## Tecnologias
 

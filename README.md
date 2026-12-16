@@ -64,6 +64,7 @@ This section had no practical exercises. It covered language features and types 
 | Exercise | Main concepts |
 |---|---|
 | [HotelReservation](./Section10-Exception-Handling/HotelReservation) | Custom exception inheriting from `Exception`, business rules enforced inside the entity, `try/catch` inside the menu loop with a generic safety net, `DateOnly` with duration via `DayNumber`, console menu with an explicit exit option |
+| [BankAccountWithdrawal](./Section10-Exception-Handling/BankAccountWithdrawal) | Custom exception thrown by the entity on invalid account data and on withdrawals above the limit or the balance, error messages including the values involved, `try/catch` with a generic safety net, monetary values with `decimal` |
 
 ## Technologies
 
